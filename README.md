@@ -20,7 +20,7 @@ The [ordinary 4 × 4 puzzle](https://www.speedsolving.com/threads/loopover-gods-
 
 ## Start here
 
-Download the [ZIP](https://github.com/Myles-Li/loopover-nrg-4x4/archive/refs/heads/main.zip) and extract it, or clone this repository. From the extracted folder, use Python 3.11 or later. No pip packages are needed for the quick checks.
+Download the [ZIP](https://github.com/Myles-Math-Research/loopover-nrg-4x4/archive/refs/heads/main.zip) and extract it, or clone this repository. From the extracted folder, use Python 3.11 or later. No pip packages are needed for the quick checks.
 
 ```sh
 python -B reproduce.py
