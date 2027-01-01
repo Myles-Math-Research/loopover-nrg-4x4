@@ -1,5 +1,7 @@
 # God's number for 4 × 4 Loopover NRG
 
+[简体中文](README.zh.md)
+
 **God's number is 39.** Of 10,461,394,944,000 reachable boards, **40** are at maximum distance. This directory contains the [paper](manuscript/paper.pdf), [all distance counts](distances.csv), [the farthest boards with solutions](solutions.txt), a standalone lower-bound check and the enumeration code.
 
 **Verification status.** This is a computer-assisted proof with partial Lean verification. Lean proves the distance-39 example from the rules and checks a two-step exit from each of 2,862,546 listed boards. The formal upper bound has one remaining premise. The list must contain every reachable even board that cannot be solved in 36 moves. To reproduce this external computation, [regenerate the layers and compare the complete set of boards](#repeat-the-full-enumeration). The quick checks alone cannot test this premise.
